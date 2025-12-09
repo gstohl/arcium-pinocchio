@@ -1,0 +1,27 @@
+[toolchain]
+package_manager = "yarn"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+arcium-pinocchio = "AAMMzeB9QKpos3Z4SsdgDFoDuHc2D1o5WhPtY3TM5AwK"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "echo 'No tests configured'"
+
+[test.validator]
+[[test.genesis]]
+address = "BpaW2ZmCJnDwizWY8eM34JtVqp2kRgnmQcedSVc9USdP"
+program = "artifacts/arcium_program_0.5.2.so"
+[[test.genesis]]
+address = "L2TExMFKdjpN9kozasaurPirfHy9P8sbXoAN1qA3S95"
+program = "artifacts/lighthouse.so"

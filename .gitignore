@@ -1,0 +1,33 @@
+# Build artifacts
+target/
+build/
+artifacts/
+
+# Dependencies
+node_modules/
+
+# Lock files
+Cargo.lock
+package-lock.json
+
+# Anchor
+.anchor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/
+
+# Test files
+test.mjs
+
+# Logs
+*.log
